@@ -1,25 +1,25 @@
-/**
- * rest api
- * 
- * this is best practice to make hybrid server
- * for mobile application and different usecase /api/users is useful
- * and for browser based /users is beneficial
- * 
- * 
- * GET /users   ---> get all users [in html document]
- * 
- * GET /users/1  --> get user with ID 1
- * GET /users/2  upto 5
- * 
- * dynamic path parameters
- * where we define with ':id' -> ':' represent postfix it will be dynamic
- * 
- * POST /users    --> CREATE NEW USER
- * 
- * PATCH /users/1  --> edit the user with ID 1
- * 
- * DELETE /users/2  --> delete user with ID 2
- */
+// /**
+//  * rest api
+//  * 
+//  * this is best practice to make hybrid server
+//  * for mobile application and different usecase /api/users is useful
+//  * and for browser based /users is beneficial
+//  * 
+//  * 
+//  * GET /users   ---> get all users [in html document]
+//  * 
+//  * GET /users/1  --> get user with ID 1
+//  * GET /users/2  upto 5
+//  * 
+//  * dynamic path parameters
+//  * where we define with ':id' -> ':' represent postfix it will be dynamic
+//  * 
+//  * POST /users    --> CREATE NEW USER
+//  * 
+//  * PATCH /users/1  --> edit the user with ID 1
+//  * 
+//  * DELETE /users/2  --> delete user with ID 2
+//  */
 
 
 // const express = require("express");
